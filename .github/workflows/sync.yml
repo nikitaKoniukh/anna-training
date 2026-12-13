@@ -1,0 +1,73 @@
+name: Sync (Garmin -> data/)
+
+# Только по запросу: тренер коммитит requests/sync (можно "days=14" внутри), или Run workflow вручную.
+on:
+  push:
+    branches: [main]
+    paths: ["requests/sync"]
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "YYYY-MM-DD (пусто = сегодня, Asia/Jerusalem)"
+        required: false
+      days:
+        description: "Сколько дней назад обновить"
+        required: false
+        default: "7"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: garmin-api
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Days to refresh
+        id: days
+        run: |
+          d="${{ inputs.days }}"
+          [ -z "$d" ] && d=$(grep -oP 'days=\K[0-9]+' requests/sync 2>/dev/null || echo 7)
+          echo "days=$d" >> "$GITHUB_OUTPUT"
+
+      - name: Pull Garmin data
+        env:
+          GARMIN_TOKENS: ${{ secrets.GARMIN_TOKENS }}
+        run: python -m hub.sync ${{ inputs.date }} --days ${{ steps.days.outputs.days }}
+
+      - name: Pull 12-week history
+        continue-on-error: true
+        env:
+          GARMIN_TOKENS: ${{ secrets.GARMIN_TOKENS }}
+        run: python -m hub.history
+
+      - name: Rotate Garmin tokens
+        if: always()
+        uses: ./.github/actions/rotate-tokens
+        with:
+          gh_pat: ${{ secrets.GH_PAT }}
+          current: ${{ secrets.GARMIN_TOKENS }}
+
+      - name: Commit data
+        run: |
+          git config user.name  "anna-training-bot"
+          git config user.email "anna-training-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && { echo "no changes"; exit 0; }
+          git commit -m "sync $(TZ=Asia/Jerusalem date +%F)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
