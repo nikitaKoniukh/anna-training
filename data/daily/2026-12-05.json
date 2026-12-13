@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-05",
+  "syncedAt": "2026-12-13T19:27:28+02:00",
+  "sleep": {
+    "sleepSeconds": 28200,
+    "deep": 3060,
+    "light": 19740,
+    "rem": 5400,
+    "awake": 480,
+    "start": 1796423102000,
+    "end": 1796451782000,
+    "score": 88,
+    "avgOvernightHrv": 49.0,
+    "restingHeartRate": 57,
+    "bodyBatteryChange": 55,
+    "avgSleepStress": 17.0,
+    "spo2Avg": null,
+    "spo2Low": null
+  },
+  "hrv": {
+    "lastNightAvg": 49,
+    "lastNight5MinHigh": 75,
+    "weeklyAvg": 46,
+    "status": "BALANCED",
+    "feedbackPhrase": "HRV_BALANCED_4",
+    "baseline": {
+      "lowUpper": 42,
+      "balancedLow": 46,
+      "balancedUpper": 63,
+      "markerValue": 0.25
+    }
+  },
+  "readiness": {
+    "score": 88,
+    "level": "HIGH",
+    "feedbackShort": "EXCELLENT_RECOVERY",
+    "sleepScore": 88,
+    "recoveryTime": 0,
+    "acuteLoad": 114,
+    "hrvWeeklyAverage": 46,
+    "hrvFactorPercent": 73,
+    "sleepHistoryFactorPercent": 69,
+    "stressHistoryFactorPercent": 79,
+    "acwrFactorPercent": 100,
+    "latest": {
+      "score": 78,
+      "level": "HIGH",
+      "recoveryTime": 758,
+      "at": "2026-12-05T07:10"
+    }
+  },
+  "stats": {
+    "totalSteps": 12561,
+    "restingHeartRate": 57,
+    "averageStressLevel": 21,
+    "maxStressLevel": 90,
+    "bodyBatteryHighestValue": 85,
+    "bodyBatteryLowestValue": 37,
+    "bodyBatteryMostRecentValue": 52,
+    "moderateIntensityMinutes": 9,
+    "vigorousIntensityMinutes": 22,
+    "activeKilocalories": 243.0,
+    "bmrKilocalories": 1442.0,
+    "totalKilocalories": 1685.0
+  },
+  "trainingStatus": {
+    "vo2max": 47.3,
+    "status": "RECOVERY_2",
+    "acuteLoad": 157,
+    "chronicLoad": 277,
+    "acwr": 0.5,
+    "loadBalance": {
+      "monthlyLoadAerobicLow": 580.4207,
+      "monthlyLoadAerobicHigh": 501.36438,
+      "monthlyLoadAnaerobic": 33.861755,
+      "trainingBalanceFeedbackPhrase": "ON_TARGET"
+    }
+  },
+  "spo2": null,
+  "activities": [
+    {
+      "activityId": 25295617416,
+      "activityName": "Running",
+      "startTimeLocal": "2026-12-05 06:43:51",
+      "duration": 1505.7950439453125,
+      "movingDuration": 1503.7860107421875,
+      "distance": 3225.93994140625,
+      "elevationGain": 27.0,
+      "averageHR": 126.0,
+      "maxHR": 140.0,
+      "averageSpeed": 2.1419999599456787,
+      "avgPower": 163.0,
+      "normPower": 167.0,
+      "maxPower": 237.0,
+      "averageRunningCadenceInStepsPerMinute": 167.265625,
+      "aerobicTrainingEffect": 2.299999952316284,
+      "anaerobicTrainingEffect": 0.0,
+      "trainingEffectLabel": "RECOVERY",
+      "activityTrainingLoad": 33.29457092285156,
+      "calories": 161.0,
+      "lapCount": 4,
+      "hrTimeInZone_1": 105.998,
+      "hrTimeInZone_2": 899.984,
+      "hrTimeInZone_3": 488.904,
+      "hrTimeInZone_4": 0.0,
+      "hrTimeInZone_5": 0.0,
+      "type": "running",
+      "avgPace": "7:46/km",
+      "laps": [
+        {
+          "lapIndex": 1,
+          "duration": 497.604,
+          "distance": 1000.0,
+          "averageHR": 120.0,
+          "maxHR": 136.0,
+          "averageSpeed": 2.009999990463257,
+          "averagePower": 158.0,
+          "elevationGain": 14.0,
+          "intensityType": "INTERVAL",
+          "pace": "8:17/km"
+        },
+        {
+          "lapIndex": 2,
+          "duration": 471.143,
+          "distance": 1000.0,
+          "averageHR": 125.0,
+          "maxHR": 138.0,
+          "averageSpeed": 2.121999979019165,
+          "averagePower": 164.0,
+          "elevationGain": 9.0,
+          "intensityType": "INTERVAL",
+          "pace": "7:51/km"
+        },
+        {
+          "lapIndex": 3,
+          "duration": 444.786,
+          "distance": 1000.0,
+          "averageHR": 130.0,
+          "maxHR": 138.0,
+          "averageSpeed": 2.247999906539917,
+          "averagePower": 164.0,
+          "elevationGain": 4.0,
+          "intensityType": "INTERVAL",
+          "pace": "7:24/km"
+        },
+        {
+          "lapIndex": 4,
+          "duration": 92.262,
+          "distance": 225.94,
+          "averageHR": 136.0,
+          "maxHR": 140.0,
+          "averageSpeed": 2.4489998817443848,
+          "averagePower": 180.0,
+          "elevationGain": 0.0,
+          "intensityType": "INTERVAL",
+          "pace": "6:48/km"
+        }
+      ]
+    }
+  ]
+}

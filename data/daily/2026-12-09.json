@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-09",
+  "syncedAt": "2026-12-13T19:27:31+02:00",
+  "sleep": {
+    "sleepSeconds": 18452,
+    "deep": 3540,
+    "light": 10200,
+    "rem": 4740,
+    "awake": 3120,
+    "start": 1796773899000,
+    "end": 1796795471000,
+    "score": 58,
+    "avgOvernightHrv": 31.0,
+    "restingHeartRate": 65,
+    "bodyBatteryChange": 22,
+    "avgSleepStress": 39.0,
+    "spo2Avg": null,
+    "spo2Low": null
+  },
+  "hrv": {
+    "lastNightAvg": 31,
+    "lastNight5MinHigh": 50,
+    "weeklyAvg": 45,
+    "status": "UNBALANCED",
+    "feedbackPhrase": "HRV_UNBALANCED_12",
+    "baseline": {
+      "lowUpper": 42,
+      "balancedLow": 46,
+      "balancedUpper": 64,
+      "markerValue": 0.24456787
+    }
+  },
+  "readiness": {
+    "score": 49,
+    "level": "LOW",
+    "feedbackShort": "LISTEN_TO_YOUR_BODY",
+    "sleepScore": 58,
+    "recoveryTime": 526,
+    "acuteLoad": 126,
+    "hrvWeeklyAverage": 45,
+    "hrvFactorPercent": 68,
+    "sleepHistoryFactorPercent": 90,
+    "stressHistoryFactorPercent": 64,
+    "acwrFactorPercent": 100,
+    "latest": {
+      "score": 50,
+      "level": "MODERATE",
+      "recoveryTime": 455,
+      "at": "2026-12-09T07:03"
+    }
+  },
+  "stats": {
+    "totalSteps": 5406,
+    "restingHeartRate": 65,
+    "averageStressLevel": 48,
+    "maxStressLevel": 98,
+    "bodyBatteryHighestValue": 30,
+    "bodyBatteryLowestValue": 5,
+    "bodyBatteryMostRecentValue": 5,
+    "moderateIntensityMinutes": 0,
+    "vigorousIntensityMinutes": 0,
+    "activeKilocalories": 192.0,
+    "bmrKilocalories": 1442.0,
+    "totalKilocalories": 1634.0
+  },
+  "trainingStatus": {
+    "vo2max": 46.8,
+    "status": "RECOVERY_2",
+    "acuteLoad": 126,
+    "chronicLoad": 243,
+    "acwr": 0.5,
+    "loadBalance": {
+      "monthlyLoadAerobicLow": 584.1123,
+      "monthlyLoadAerobicHigh": 296.5796,
+      "monthlyLoadAnaerobic": 33.861755,
+      "trainingBalanceFeedbackPhrase": "AEROBIC_HIGH_SHORTAGE"
+    }
+  },
+  "spo2": null,
+  "activities": []
+}

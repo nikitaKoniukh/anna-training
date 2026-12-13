@@ -1,0 +1,64 @@
+{
+ "speed": [
+  {
+   "from": "2026-09-30",
+   "until": "2026-09-30",
+   "series": "running",
+   "value": 0.30277693000000006,
+   "updatedDate": "2026-09-30"
+  },
+  {
+   "from": "2026-10-12",
+   "until": "2026-10-12",
+   "series": "running",
+   "value": 0.30277693000000006,
+   "updatedDate": "2026-10-12"
+  },
+  {
+   "from": "2026-10-21",
+   "until": "2026-10-21",
+   "series": "running",
+   "value": 0.30277693000000006,
+   "updatedDate": "2026-10-21"
+  }
+ ],
+ "heart_rate": [
+  {
+   "from": "2026-09-30",
+   "until": "2026-09-30",
+   "series": "running",
+   "value": 175.0,
+   "updatedDate": "2026-09-30"
+  },
+  {
+   "from": "2026-10-12",
+   "until": "2026-10-12",
+   "series": "running",
+   "value": 177.0,
+   "updatedDate": "2026-10-12"
+  },
+  {
+   "from": "2026-10-21",
+   "until": "2026-10-21",
+   "series": "running",
+   "value": 162.0,
+   "updatedDate": "2026-10-21"
+  }
+ ],
+ "power": [
+  {
+   "from": "2026-09-30",
+   "until": "2026-09-30",
+   "series": "running",
+   "value": 226.0,
+   "updatedDate": "2026-09-30"
+  },
+  {
+   "from": "2026-11-20",
+   "until": "2026-11-20",
+   "series": "running",
+   "value": 226.0,
+   "updatedDate": "2026-11-20"
+  }
+ ]
+}

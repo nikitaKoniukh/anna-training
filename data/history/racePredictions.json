@@ -1,0 +1,852 @@
+[
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-09-20",
+  "time5K": 1634,
+  "time10K": 3600,
+  "timeHalfMarathon": 8373,
+  "timeMarathon": 19173
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-09-21",
+  "time5K": 1636,
+  "time10K": 3602,
+  "timeHalfMarathon": 8377,
+  "timeMarathon": 19179
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-09-22",
+  "time5K": null,
+  "time10K": null,
+  "timeHalfMarathon": null,
+  "timeMarathon": null
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-09-23",
+  "time5K": 1639,
+  "time10K": 3607,
+  "timeHalfMarathon": 8386,
+  "timeMarathon": 19194
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-09-24",
+  "time5K": 1641,
+  "time10K": 3610,
+  "timeHalfMarathon": 8390,
+  "timeMarathon": 19202
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-09-25",
+  "time5K": 1643,
+  "time10K": 3613,
+  "timeHalfMarathon": 8394,
+  "timeMarathon": 19210
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-09-26",
+  "time5K": 1645,
+  "time10K": 3615,
+  "timeHalfMarathon": 8399,
+  "timeMarathon": 19217
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-09-27",
+  "time5K": 1646,
+  "time10K": 3618,
+  "timeHalfMarathon": 8403,
+  "timeMarathon": 19225
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-09-28",
+  "time5K": 1643,
+  "time10K": 3612,
+  "timeHalfMarathon": 8398,
+  "timeMarathon": 19248
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-09-29",
+  "time5K": 1646,
+  "time10K": 3615,
+  "timeHalfMarathon": 8404,
+  "timeMarathon": 19259
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-09-30",
+  "time5K": 1647,
+  "time10K": 3618,
+  "timeHalfMarathon": 8409,
+  "timeMarathon": 19269
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-01",
+  "time5K": 1679,
+  "time10K": 3680,
+  "timeHalfMarathon": 8546,
+  "timeMarathon": 19575
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-02",
+  "time5K": 1682,
+  "time10K": 3682,
+  "timeHalfMarathon": 8551,
+  "timeMarathon": 19584
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-03",
+  "time5K": 1683,
+  "time10K": 3685,
+  "timeHalfMarathon": 8555,
+  "timeMarathon": 19593
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-04",
+  "time5K": 1697,
+  "time10K": 3710,
+  "timeHalfMarathon": 8599,
+  "timeMarathon": 19647
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-05",
+  "time5K": 1698,
+  "time10K": 3712,
+  "timeHalfMarathon": 8603,
+  "timeMarathon": 19656
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-06",
+  "time5K": 1723,
+  "time10K": 3758,
+  "timeHalfMarathon": 8698,
+  "timeMarathon": 19852
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-07",
+  "time5K": 1718,
+  "time10K": 3755,
+  "timeHalfMarathon": 8692,
+  "timeMarathon": 19811
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-08",
+  "time5K": 1713,
+  "time10K": 3745,
+  "timeHalfMarathon": 8680,
+  "timeMarathon": 19816
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-09",
+  "time5K": 1713,
+  "time10K": 3745,
+  "timeHalfMarathon": 8681,
+  "timeMarathon": 19820
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-10",
+  "time5K": 1697,
+  "time10K": 3709,
+  "timeHalfMarathon": 8573,
+  "timeMarathon": 19509
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-11",
+  "time5K": 1697,
+  "time10K": 3709,
+  "timeHalfMarathon": 8573,
+  "timeMarathon": 19511
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-12",
+  "time5K": 1697,
+  "time10K": 3709,
+  "timeHalfMarathon": 8574,
+  "timeMarathon": 19513
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-13",
+  "time5K": 1715,
+  "time10K": 3741,
+  "timeHalfMarathon": 8642,
+  "timeMarathon": 19644
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-14",
+  "time5K": 1715,
+  "time10K": 3742,
+  "timeHalfMarathon": 8642,
+  "timeMarathon": 19647
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-15",
+  "time5K": 1725,
+  "time10K": 3759,
+  "timeHalfMarathon": 8676,
+  "timeMarathon": 19699
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-16",
+  "time5K": 1725,
+  "time10K": 3760,
+  "timeHalfMarathon": 8677,
+  "timeMarathon": 19703
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-17",
+  "time5K": 1714,
+  "time10K": 3733,
+  "timeHalfMarathon": 8602,
+  "timeMarathon": 19493
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-18",
+  "time5K": 1716,
+  "time10K": 3736,
+  "timeHalfMarathon": 8609,
+  "timeMarathon": 19507
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-19",
+  "time5K": 1679,
+  "time10K": 3657,
+  "timeHalfMarathon": 8308,
+  "timeMarathon": 18554
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-20",
+  "time5K": 1683,
+  "time10K": 3666,
+  "timeHalfMarathon": 8321,
+  "timeMarathon": 18587
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-21",
+  "time5K": 1679,
+  "time10K": 3651,
+  "timeHalfMarathon": 8293,
+  "timeMarathon": 18498
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-22",
+  "time5K": 1680,
+  "time10K": 3653,
+  "timeHalfMarathon": 8297,
+  "timeMarathon": 18508
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-23",
+  "time5K": 1666,
+  "time10K": 3631,
+  "timeHalfMarathon": 8263,
+  "timeMarathon": 18403
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-24",
+  "time5K": 1668,
+  "time10K": 3632,
+  "timeHalfMarathon": 8265,
+  "timeMarathon": 18408
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-25",
+  "time5K": 1659,
+  "time10K": 3608,
+  "timeHalfMarathon": 8215,
+  "timeMarathon": 18245
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-26",
+  "time5K": 1659,
+  "time10K": 3609,
+  "timeHalfMarathon": 8217,
+  "timeMarathon": 18250
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-27",
+  "time5K": 1660,
+  "time10K": 3611,
+  "timeHalfMarathon": 8219,
+  "timeMarathon": 18255
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-28",
+  "time5K": 1643,
+  "time10K": 3577,
+  "timeHalfMarathon": 8165,
+  "timeMarathon": 18108
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-29",
+  "time5K": 1643,
+  "time10K": 3579,
+  "timeHalfMarathon": 8167,
+  "timeMarathon": 18112
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-30",
+  "time5K": 1644,
+  "time10K": 3580,
+  "timeHalfMarathon": 8169,
+  "timeMarathon": 18117
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-10-31",
+  "time5K": 1645,
+  "time10K": 3579,
+  "timeHalfMarathon": 8160,
+  "timeMarathon": 18071
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-01",
+  "time5K": 1645,
+  "time10K": 3580,
+  "timeHalfMarathon": 8163,
+  "timeMarathon": 18075
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-02",
+  "time5K": 1613,
+  "time10K": 3515,
+  "timeHalfMarathon": 8050,
+  "timeMarathon": 17822
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-03",
+  "time5K": 1614,
+  "time10K": 3516,
+  "timeHalfMarathon": 8052,
+  "timeMarathon": 17826
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-04",
+  "time5K": 1614,
+  "time10K": 3517,
+  "timeHalfMarathon": 8054,
+  "timeMarathon": 17830
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-05",
+  "time5K": 1615,
+  "time10K": 3515,
+  "timeHalfMarathon": 8039,
+  "timeMarathon": 17778
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-06",
+  "time5K": 1616,
+  "time10K": 3516,
+  "timeHalfMarathon": 8041,
+  "timeMarathon": 17782
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-07",
+  "time5K": 1601,
+  "time10K": 3486,
+  "timeHalfMarathon": 7973,
+  "timeMarathon": 17668
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-08",
+  "time5K": 1603,
+  "time10K": 3488,
+  "timeHalfMarathon": 7976,
+  "timeMarathon": 17673
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-09",
+  "time5K": 1577,
+  "time10K": 3436,
+  "timeHalfMarathon": 7856,
+  "timeMarathon": 17390
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-10",
+  "time5K": 1565,
+  "time10K": 3411,
+  "timeHalfMarathon": 7798,
+  "timeMarathon": 17294
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-11",
+  "time5K": 1578,
+  "time10K": 3441,
+  "timeHalfMarathon": 7869,
+  "timeMarathon": 17394
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-12",
+  "time5K": 1582,
+  "time10K": 3447,
+  "timeHalfMarathon": 7881,
+  "timeMarathon": 17417
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-13",
+  "time5K": 1582,
+  "time10K": 3448,
+  "timeHalfMarathon": 7884,
+  "timeMarathon": 17420
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-14",
+  "time5K": 1580,
+  "time10K": 3444,
+  "timeHalfMarathon": 7878,
+  "timeMarathon": 17421
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-15",
+  "time5K": 1590,
+  "time10K": 3463,
+  "timeHalfMarathon": 7920,
+  "timeMarathon": 17483
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-16",
+  "time5K": 1604,
+  "time10K": 3492,
+  "timeHalfMarathon": 7978,
+  "timeMarathon": 17595
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-17",
+  "time5K": 1604,
+  "time10K": 3495,
+  "timeHalfMarathon": 7985,
+  "timeMarathon": 17611
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-18",
+  "time5K": 1599,
+  "time10K": 3480,
+  "timeHalfMarathon": 7963,
+  "timeMarathon": 17549
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-19",
+  "time5K": 1597,
+  "time10K": 3476,
+  "timeHalfMarathon": 7955,
+  "timeMarathon": 17531
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-20",
+  "time5K": 1598,
+  "time10K": 3477,
+  "timeHalfMarathon": 7958,
+  "timeMarathon": 17537
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-21",
+  "time5K": 1598,
+  "time10K": 3474,
+  "timeHalfMarathon": 7962,
+  "timeMarathon": 17550
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-22",
+  "time5K": 1599,
+  "time10K": 3476,
+  "timeHalfMarathon": 7964,
+  "timeMarathon": 17556
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-23",
+  "time5K": 1604,
+  "time10K": 3489,
+  "timeHalfMarathon": 7987,
+  "timeMarathon": 17617
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-24",
+  "time5K": 1610,
+  "time10K": 3501,
+  "timeHalfMarathon": 8005,
+  "timeMarathon": 17661
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-25",
+  "time5K": 1593,
+  "time10K": 3464,
+  "timeHalfMarathon": 7906,
+  "timeMarathon": 17468
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-26",
+  "time5K": 1593,
+  "time10K": 3466,
+  "timeHalfMarathon": 7909,
+  "timeMarathon": 17475
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-27",
+  "time5K": 1594,
+  "time10K": 3467,
+  "timeHalfMarathon": 7911,
+  "timeMarathon": 17481
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-28",
+  "time5K": 1598,
+  "time10K": 3477,
+  "timeHalfMarathon": 7926,
+  "timeMarathon": 17520
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-29",
+  "time5K": 1603,
+  "time10K": 3488,
+  "timeHalfMarathon": 7943,
+  "timeMarathon": 17562
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-11-30",
+  "time5K": 1581,
+  "time10K": 3443,
+  "timeHalfMarathon": 7877,
+  "timeMarathon": 17390
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-01",
+  "time5K": 1582,
+  "time10K": 3445,
+  "timeHalfMarathon": 7879,
+  "timeMarathon": 17394
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-02",
+  "time5K": 1582,
+  "time10K": 3446,
+  "timeHalfMarathon": 7881,
+  "timeMarathon": 17399
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-03",
+  "time5K": 1586,
+  "time10K": 3453,
+  "timeHalfMarathon": 7892,
+  "timeMarathon": 17427
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-04",
+  "time5K": 1589,
+  "time10K": 3462,
+  "timeHalfMarathon": 7906,
+  "timeMarathon": 17463
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-05",
+  "time5K": 1593,
+  "time10K": 3470,
+  "timeHalfMarathon": 7915,
+  "timeMarathon": 17481
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-06",
+  "time5K": 1597,
+  "time10K": 3478,
+  "timeHalfMarathon": 7927,
+  "timeMarathon": 17512
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-07",
+  "time5K": 1601,
+  "time10K": 3486,
+  "timeHalfMarathon": 7940,
+  "timeMarathon": 17543
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-08",
+  "time5K": 1602,
+  "time10K": 3490,
+  "timeHalfMarathon": 7947,
+  "timeMarathon": 17561
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-09",
+  "time5K": 1613,
+  "time10K": 3511,
+  "timeHalfMarathon": 7982,
+  "timeMarathon": 17660
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-10",
+  "time5K": 1575,
+  "time10K": 3431,
+  "timeHalfMarathon": 7845,
+  "timeMarathon": 17333
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-11",
+  "time5K": 1578,
+  "time10K": 3437,
+  "timeHalfMarathon": 7854,
+  "timeMarathon": 17355
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-12",
+  "time5K": 1563,
+  "time10K": 3405,
+  "timeHalfMarathon": 7824,
+  "timeMarathon": 17295
+ },
+ {
+  "userId": 105191542,
+  "fromCalendarDate": "2026-09-20",
+  "toCalendarDate": "2026-12-13",
+  "calendarDate": "2026-12-13",
+  "time5K": 1563,
+  "time10K": 3406,
+  "timeHalfMarathon": 7827,
+  "timeMarathon": 17303
+ }
+]
