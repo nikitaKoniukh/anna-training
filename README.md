@@ -16,7 +16,7 @@ Claude: разбор → reports/ + черновики drafts/<дата>.json �
 | `workouts/` | утверждённые тренировки (уходят на часы) |
 | `logs/pushed.jsonl` | что отправлено |
 | `data/` | данные Garmin |
-| `hub/` | sync / workout_builder / push_workout (из training-hub) |
+| `hub/` | sync / workout_builder / push_workout (из training-hub), `review` — сводка по неделям |
 
 ## Настройка (один раз)
 
