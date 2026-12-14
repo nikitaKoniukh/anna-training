@@ -1,35 +1,5 @@
 [
  {
-  "calendarDate": "2026-09-20",
-  "values": {
-   "remTime": 6540,
-   "restingHeartRate": 53,
-   "respiration": 15.49,
-   "localSleepEndTimeInMillis": 1789886183000,
-   "awakeTime": 2220,
-   "spO2": null,
-   "localSleepStartTimeInMillis": 1789853003000,
-   "sleepAlignmentOswStart": -80,
-   "sleepAlignmentStatus": "ALIGNED",
-   "hrvStatus": "BALANCED",
-   "sleepAlignmentOswEnd": 360,
-   "sleepScore": 85,
-   "lightTime": 16020,
-   "avgOvernightHrv": 56.0,
-   "totalSleepTimeInSeconds": 30960,
-   "deepTime": 8400,
-   "sleepScoreQuality": "GOOD",
-   "sleepNeed": 410,
-   "bodyBatteryChange": 65,
-   "gmtSleepStartTimeInMillis": 1789842203000,
-   "gmtSleepEndTimeInMillis": 1789875383000,
-   "skinTempF": -0.7,
-   "skinTempC": -0.4,
-   "avgHeartRate": 63.0,
-   "hrv7dAverage": 55.0
-  }
- },
- {
   "calendarDate": "2026-09-21",
   "values": {
    "remTime": 0,
@@ -2397,6 +2367,36 @@
    "skinTempC": -0.0,
    "avgHeartRate": 67.0,
    "hrv7dAverage": 42.0
+  }
+ },
+ {
+  "calendarDate": "2026-12-14",
+  "values": {
+   "remTime": 4020,
+   "restingHeartRate": 59,
+   "respiration": 15.77,
+   "localSleepEndTimeInMillis": 1797227507000,
+   "awakeTime": 1440,
+   "spO2": null,
+   "localSleepStartTimeInMillis": 1797196007000,
+   "sleepAlignmentOswStart": -100,
+   "sleepAlignmentStatus": "ALIGNED",
+   "hrvStatus": "UNBALANCED",
+   "sleepAlignmentOswEnd": 340,
+   "sleepScore": 80,
+   "lightTime": 21840,
+   "avgOvernightHrv": 47.0,
+   "totalSleepTimeInSeconds": 30060,
+   "deepTime": 4200,
+   "sleepScoreQuality": "GOOD",
+   "sleepNeed": 420,
+   "bodyBatteryChange": 57,
+   "gmtSleepStartTimeInMillis": 1797188807000,
+   "gmtSleepEndTimeInMillis": 1797220307000,
+   "skinTempF": 0.0,
+   "skinTempC": 0.0,
+   "avgHeartRate": 65.0,
+   "hrv7dAverage": 43.0
   }
  }
 ]

@@ -1,5 +1,20 @@
 [
  {
+  "activityId": 25388874755,
+  "startTimeLocal": "2026-12-14 06:02:18",
+  "duration": 2406.843994140625,
+  "distance": 5216.919921875,
+  "averageHR": 131.0,
+  "averageSpeed": 2.1679999828338623,
+  "activityTrainingLoad": 45.61175537109375,
+  "aerobicTrainingEffect": 2.5999999046325684,
+  "anaerobicTrainingEffect": 0.0,
+  "avgPower": 162.0,
+  "normPower": 164.0,
+  "elevationGain": 24.0,
+  "type": "running"
+ },
+ {
   "activityId": 25369991805,
   "startTimeLocal": "2026-12-12 06:45:23",
   "duration": 5360.5380859375,
@@ -693,17 +708,5 @@
   "anaerobicTrainingEffect": 0.20000000298023224,
   "elevationGain": 111.0,
   "type": "road_biking"
- },
- {
-  "activityId": 24549618996,
-  "startTimeLocal": "2026-09-20 06:36:46",
-  "duration": 1941.1090087890625,
-  "distance": 0.0,
-  "averageHR": 99.0,
-  "averageSpeed": 0.0,
-  "activityTrainingLoad": 18.625259399414062,
-  "aerobicTrainingEffect": 1.399999976158142,
-  "anaerobicTrainingEffect": 0.4000000059604645,
-  "type": "pilates"
  }
 ]
