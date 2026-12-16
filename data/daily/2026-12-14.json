@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "syncedAt": "2026-12-14T08:26:18+02:00",
+  "syncedAt": "2026-12-16T12:07:18+02:00",
   "sleep": {
     "sleepSeconds": 30060,
     "deep": 4200,
@@ -43,25 +43,25 @@
     "stressHistoryFactorPercent": 60,
     "acwrFactorPercent": 88,
     "latest": {
-      "score": 49,
-      "level": "LOW",
-      "recoveryTime": 1085,
-      "at": "2026-12-14T06:43"
+      "score": 50,
+      "level": "MODERATE",
+      "recoveryTime": 973,
+      "at": "2026-12-14T08:35"
     }
   },
   "stats": {
-    "totalSteps": 7318,
+    "totalSteps": 13907,
     "restingHeartRate": 59,
-    "averageStressLevel": 15,
-    "maxStressLevel": 73,
+    "averageStressLevel": 32,
+    "maxStressLevel": 97,
     "bodyBatteryHighestValue": 75,
-    "bodyBatteryLowestValue": 31,
-    "bodyBatteryMostRecentValue": 66,
+    "bodyBatteryLowestValue": 21,
+    "bodyBatteryMostRecentValue": 37,
     "moderateIntensityMinutes": 7,
     "vigorousIntensityMinutes": 33,
-    "activeKilocalories": 224.0,
-    "bmrKilocalories": 452.0,
-    "totalKilocalories": 676.0
+    "activeKilocalories": 437.0,
+    "bmrKilocalories": 1442.0,
+    "totalKilocalories": 1879.0
   },
   "trainingStatus": {
     "vo2max": 46.7,
