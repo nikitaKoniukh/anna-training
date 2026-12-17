@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-17",
+  "syncedAt": "2026-12-17T08:29:56+02:00",
+  "lactateThreshold": {
+    "speed_and_heart_rate": {
+      "userProfilePK": 105191542,
+      "version": 1792608195889,
+      "calendarDate": "2026-10-21T21:43:15.846",
+      "sequence": 1792608195889,
+      "speed": 0.30277693000000006,
+      "heartRate": 162,
+      "heartRateCycling": null
+    },
+    "power": {
+      "userProfilePk": 105191542,
+      "calendarDate": "2026-11-20T20:25:37.821",
+      "origin": "weight",
+      "sport": "RUNNING",
+      "functionalThresholdPower": 226,
+      "weight": 50.0,
+      "powerToWeight": 4.52,
+      "ftpCreateTime": "2026-09-30T06:46:25.0",
+      "weightCreateTime": "2026-11-20T20:25:37.821",
+      "isStale": false
+    }
+  },
+  "racePredictions": {
+    "userId": 105191542,
+    "fromCalendarDate": null,
+    "toCalendarDate": null,
+    "calendarDate": "2026-12-17",
+    "time5K": 1559,
+    "time10K": 3392,
+    "timeHalfMarathon": 7803,
+    "timeMarathon": 17239
+  },
+  "maxMetrics": [
+    {
+      "userId": 105191542,
+      "generic": {
+        "calendarDate": "2026-12-17",
+        "vo2MaxPreciseValue": 46.9,
+        "vo2MaxValue": 47.0,
+        "fitnessAge": null,
+        "fitnessAgeDescription": null,
+        "maxMetCategory": 0,
+        "sport": "RUNNING",
+        "subSport": "GENERIC"
+      },
+      "cycling": null,
+      "heatAltitudeAcclimation": {
+        "calendarDate": "2026-12-17",
+        "altitudeAcclimationDate": "2026-12-17",
+        "previousAltitudeAcclimationDate": "2026-12-17",
+        "heatAcclimationDate": "2026-12-17",
+        "previousHeatAcclimationDate": "2026-12-17",
+        "altitudeAcclimation": 0,
+        "previousAltitudeAcclimation": 0,
+        "heatAcclimationPercentage": 0,
+        "previousHeatAcclimationPercentage": 0,
+        "heatTrend": null,
+        "altitudeTrend": null,
+        "currentAltitude": 0,
+        "previousAltitude": 0,
+        "acclimationPercentage": 0,
+        "previousAcclimationPercentage": 0,
+        "altitudeAcclimationLocalTimestamp": "2026-12-17T08:08:31.0"
+      }
+    }
+  ],
+  "cyclingFtp": {
+    "userProfilePK": 105191542,
+    "version": 1781886053703,
+    "calendarDate": "2026-06-19T18:20:43.0",
+    "isStale": false,
+    "sequence": 1781886053703,
+    "sport": "CYCLING",
+    "functionalThresholdPower": 122,
+    "biometricSourceType": "CHANGE_LOG"
+  },
+  "enduranceScore": {
+    "userProfilePK": 105191542,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-17",
+    "avg": null,
+    "max": null,
+    "groupMap": {
+      "2026-11-13": {
+        "groupAverage": null,
+        "groupMax": null,
+        "enduranceContributorDTOList": []
+      },
+      "2026-11-20": {
+        "groupAverage": null,
+        "groupMax": null,
+        "enduranceContributorDTOList": []
+      },
+      "2026-11-27": {
+        "groupAverage": null,
+        "groupMax": null,
+        "enduranceContributorDTOList": []
+      },
+      "2026-12-04": {
+        "groupAverage": null,
+        "groupMax": null,
+        "enduranceContributorDTOList": []
+      },
+      "2026-12-11": {
+        "groupAverage": null,
+        "groupMax": null,
+        "enduranceContributorDTOList": []
+      }
+    },
+    "enduranceScoreDTO": null
+  },
+  "runningTolerance": [],
+  "runningEconomy": {},
+  "criticalSwimSpeed": {},
+  "hillScore": {
+    "userProfilePK": 105191542,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-17",
+    "periodAvgScore": {
+      "2026-11-19": null
+    },
+    "maxScore": null,
+    "hillScoreDTOList": []
+  },
+  "summary": {
+    "ltPace": "5:30",
+    "ltPaceSec": 330.3,
+    "ltHr": 162,
+    "ltDate": "2026-10-21",
+    "predict_5k": "0:25:59",
+    "predict_10k": "0:56:32",
+    "predict_half": "2:10:03",
+    "predict_marathon": "4:47:19",
+    "vo2max": 46.9,
+    "ftpCycling": 122,
+    "ftpRunningPower": 226,
+    "weightKg": 50.0
+  }
+}

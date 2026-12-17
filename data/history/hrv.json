@@ -1259,6 +1259,21 @@
    "status": "UNBALANCED",
    "feedbackPhrase": "HRV_UNBALANCED_10",
    "createTimeStamp": "2026-12-16T03:32:11.445"
+  },
+  {
+   "calendarDate": "2026-12-17",
+   "weeklyAvg": 42,
+   "lastNightAvg": 39,
+   "lastNight5MinHigh": 62,
+   "baseline": {
+    "lowUpper": 41,
+    "balancedLow": 44,
+    "balancedUpper": 63,
+    "markerValue": 0.1795044
+   },
+   "status": "UNBALANCED",
+   "feedbackPhrase": "HRV_UNBALANCED_10",
+   "createTimeStamp": "2026-12-17T05:06:56.902"
   }
  ],
  "userProfilePk": 105191542

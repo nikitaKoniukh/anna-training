@@ -1,5 +1,20 @@
 [
  {
+  "activityId": 25420889983,
+  "startTimeLocal": "2026-12-17 07:11:55",
+  "duration": 3307.488037109375,
+  "distance": 8174.89013671875,
+  "averageHR": 143.0,
+  "averageSpeed": 2.4719998836517334,
+  "activityTrainingLoad": 154.21868896484375,
+  "aerobicTrainingEffect": 4.199999809265137,
+  "anaerobicTrainingEffect": 0.0,
+  "avgPower": 182.0,
+  "normPower": 190.0,
+  "elevationGain": 40.0,
+  "type": "running"
+ },
+ {
   "activityId": 25410012591,
   "startTimeLocal": "2026-12-16 05:32:57",
   "duration": 1115.862060546875,

@@ -2428,5 +2428,35 @@
    "avgHeartRate": 66.0,
    "hrv7dAverage": 44.0
   }
+ },
+ {
+  "calendarDate": "2026-12-17",
+  "values": {
+   "remTime": 4740,
+   "restingHeartRate": 65,
+   "respiration": 15.0,
+   "localSleepEndTimeInMillis": 1797488905000,
+   "awakeTime": 300,
+   "spO2": null,
+   "localSleepStartTimeInMillis": 1797460285000,
+   "sleepAlignmentOswStart": -100,
+   "sleepAlignmentStatus": "ALIGNED",
+   "hrvStatus": "UNBALANCED",
+   "sleepAlignmentOswEnd": 340,
+   "sleepScore": 81,
+   "lightTime": 20400,
+   "avgOvernightHrv": 39.0,
+   "totalSleepTimeInSeconds": 28320,
+   "deepTime": 3180,
+   "sleepScoreQuality": "GOOD",
+   "sleepNeed": 420,
+   "bodyBatteryChange": 38,
+   "gmtSleepStartTimeInMillis": 1797453085000,
+   "gmtSleepEndTimeInMillis": 1797481705000,
+   "skinTempF": 0.7,
+   "skinTempC": 0.4,
+   "avgHeartRate": 69.0,
+   "hrv7dAverage": 42.0
+  }
  }
 ]

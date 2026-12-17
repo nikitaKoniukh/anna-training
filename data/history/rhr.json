@@ -1,9 +1,5 @@
 [
  {
-  "calendarDate": "2026-09-23",
-  "value": 59.0
- },
- {
   "calendarDate": "2026-09-24",
   "value": 56.0
  },
@@ -338,5 +334,9 @@
  {
   "calendarDate": "2026-12-16",
   "value": 62.0
+ },
+ {
+  "calendarDate": "2026-12-17",
+  "value": 65.0
  }
 ]
