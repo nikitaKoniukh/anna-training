@@ -3,3 +3,5 @@
 {"date": "2026-12-19", "file": "workouts/2026-12-19.json", "sha": "f55f1d691e6fa5b1", "workoutId": 1791759526, "scheduleId": 1870818649, "name": "Длинная 1:25 ≤135", "pushedAt": "2026-12-13T19:56:46+02:00"}
 {"date": "2026-12-20", "file": "workouts/2026-12-20.json", "sha": "ca01c5837a64356b", "workoutId": 1791759531, "scheduleId": 1870818652, "name": "Восст. 30' ≤128", "pushedAt": "2026-12-13T19:56:47+02:00"}
 {"date": "2026-12-17", "file": "workouts/2026-12-17.json", "sha": "a4ca9ca7f73b3ba6", "workoutId": 1795295580, "scheduleId": 1874376992, "name": "Тест порога 30'", "pushedAt": "2026-12-16T12:33:01+02:00"}
+{"date": "2026-12-19", "file": "workouts/2026-12-19.json", "sha": "a4343e507a9f0faa", "workoutId": 1796694606, "scheduleId": 1875766542, "name": "Длинная 1:55 ≤135", "pushedAt": "2026-12-18T09:20:27+02:00"}
+{"date": "2026-12-20", "file": "workouts/2026-12-20.json", "sha": "6f93d627dc88b77d", "workoutId": 1796694607, "scheduleId": 1875766545, "name": "Восст. 25' ≤128", "pushedAt": "2026-12-18T09:20:28+02:00"}
