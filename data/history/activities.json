@@ -723,17 +723,5 @@
   "aerobicTrainingEffect": 2.200000047683716,
   "anaerobicTrainingEffect": 0.30000001192092896,
   "type": "strength_training"
- },
- {
-  "activityId": 24549619882,
-  "startTimeLocal": "2026-09-24 07:30:06",
-  "duration": 4219.73486328125,
-  "distance": 0.0,
-  "averageHR": 106.0,
-  "averageSpeed": 0.0,
-  "activityTrainingLoad": 46.13531494140625,
-  "aerobicTrainingEffect": 2.0,
-  "anaerobicTrainingEffect": 2.0,
-  "type": "strength_training"
  }
 ]

@@ -1,35 +1,5 @@
 [
  {
-  "calendarDate": "2026-09-24",
-  "values": {
-   "remTime": 6060,
-   "restingHeartRate": 56,
-   "respiration": 15.75,
-   "localSleepEndTimeInMillis": 1790227112000,
-   "awakeTime": 300,
-   "spO2": null,
-   "localSleepStartTimeInMillis": 1790199243000,
-   "sleepAlignmentOswStart": -80,
-   "sleepAlignmentStatus": "ALIGNED",
-   "hrvStatus": "BALANCED",
-   "sleepAlignmentOswEnd": 360,
-   "sleepScore": 97,
-   "lightTime": 13620,
-   "avgOvernightHrv": 62.0,
-   "totalSleepTimeInSeconds": 27569,
-   "deepTime": 7920,
-   "sleepScoreQuality": "EXCELLENT",
-   "sleepNeed": 440,
-   "bodyBatteryChange": 72,
-   "gmtSleepStartTimeInMillis": 1790188443000,
-   "gmtSleepEndTimeInMillis": 1790216312000,
-   "skinTempF": 0.6,
-   "skinTempC": 0.3,
-   "avgHeartRate": 62.0,
-   "hrv7dAverage": 61.0
-  }
- },
- {
   "calendarDate": "2026-09-25",
   "values": {
    "remTime": 5520,
@@ -2433,7 +2403,7 @@
   "calendarDate": "2026-12-17",
   "values": {
    "remTime": 4740,
-   "restingHeartRate": 65,
+   "restingHeartRate": 64,
    "respiration": 15.0,
    "localSleepEndTimeInMillis": 1797488905000,
    "awakeTime": 300,
@@ -2457,6 +2427,36 @@
    "skinTempC": 0.4,
    "avgHeartRate": 69.0,
    "hrv7dAverage": 42.0
+  }
+ },
+ {
+  "calendarDate": "2026-12-18",
+  "values": {
+   "remTime": 2340,
+   "restingHeartRate": 62,
+   "respiration": 15.78,
+   "localSleepEndTimeInMillis": 1797573571000,
+   "awakeTime": 360,
+   "spO2": null,
+   "localSleepStartTimeInMillis": 1797545131000,
+   "sleepAlignmentOswStart": -100,
+   "sleepAlignmentStatus": "ALIGNED",
+   "hrvStatus": "BALANCED",
+   "sleepAlignmentOswEnd": 340,
+   "sleepScore": 77,
+   "lightTime": 22500,
+   "avgOvernightHrv": 44.0,
+   "totalSleepTimeInSeconds": 28080,
+   "deepTime": 3240,
+   "sleepScoreQuality": "FAIR",
+   "sleepNeed": 470,
+   "bodyBatteryChange": 48,
+   "gmtSleepStartTimeInMillis": 1797537931000,
+   "gmtSleepEndTimeInMillis": 1797566371000,
+   "skinTempF": -0.2,
+   "skinTempC": -0.1,
+   "avgHeartRate": 66.0,
+   "hrv7dAverage": 44.0
   }
  }
 ]
