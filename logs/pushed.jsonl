@@ -5,3 +5,7 @@
 {"date": "2026-12-17", "file": "workouts/2026-12-17.json", "sha": "a4ca9ca7f73b3ba6", "workoutId": 1795295580, "scheduleId": 1874376992, "name": "Тест порога 30'", "pushedAt": "2026-12-16T12:33:01+02:00"}
 {"date": "2026-12-19", "file": "workouts/2026-12-19.json", "sha": "a4343e507a9f0faa", "workoutId": 1796694606, "scheduleId": 1875766542, "name": "Длинная 1:55 ≤135", "pushedAt": "2026-12-18T09:20:27+02:00"}
 {"date": "2026-12-20", "file": "workouts/2026-12-20.json", "sha": "6f93d627dc88b77d", "workoutId": 1796694607, "scheduleId": 1875766545, "name": "Восст. 25' ≤128", "pushedAt": "2026-12-18T09:20:28+02:00"}
+{"date": "2026-12-21", "file": "workouts/2026-12-21.json", "sha": "110b9f3fe24b5b63", "workoutId": 1798949378, "scheduleId": 1878037437, "name": "Восст. 45' ≤128", "pushedAt": "2026-12-20T19:55:23+02:00"}
+{"date": "2026-12-23", "file": "workouts/2026-12-23.json", "sha": "841dec122da4b2a1", "workoutId": 1798949404, "scheduleId": 1878037465, "name": "МТ 2×15' 136–143 · 60'", "pushedAt": "2026-12-20T19:55:23+02:00"}
+{"date": "2026-12-26", "file": "workouts/2026-12-26.json", "sha": "ecc2b0ef7be340e6", "workoutId": 1798949421, "scheduleId": 1878037478, "name": "Лонг 2:00 · 20' МТ", "pushedAt": "2026-12-20T19:55:23+02:00"}
+{"date": "2026-12-27", "file": "workouts/2026-12-27.json", "sha": "539ce57a86b35db3", "workoutId": 1798949429, "scheduleId": 1878037488, "name": "Восст. 30' ≤128", "pushedAt": "2026-12-20T19:55:24+02:00"}
