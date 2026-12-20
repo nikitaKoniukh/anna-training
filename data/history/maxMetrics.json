@@ -1208,11 +1208,11 @@
    "previousHeatAcclimationPercentage": 0,
    "heatTrend": null,
    "altitudeTrend": null,
-   "currentAltitude": 0,
+   "currentAltitude": 78,
    "previousAltitude": 0,
    "acclimationPercentage": 0,
    "previousAcclimationPercentage": 0,
-   "altitudeAcclimationLocalTimestamp": "2026-12-19T09:06:48.0"
+   "altitudeAcclimationLocalTimestamp": "2026-12-19T23:56:21.0"
   }
  }
 ]
