@@ -1,5 +1,45 @@
 [
  {
+  "activityId": 25479666621,
+  "startTimeLocal": "2026-12-23 05:35:54",
+  "duration": 3609.281982421875,
+  "distance": 8054.2001953125,
+  "averageHR": 134.0,
+  "averageSpeed": 2.2320001125335693,
+  "activityTrainingLoad": 82.48228454589844,
+  "aerobicTrainingEffect": 3.200000047683716,
+  "anaerobicTrainingEffect": 0.0,
+  "avgPower": 165.0,
+  "normPower": 169.0,
+  "elevationGain": 32.0,
+  "type": "running"
+ },
+ {
+  "activityId": 25469468055,
+  "startTimeLocal": "2026-12-22 07:15:52",
+  "duration": 4110.64111328125,
+  "averageHR": 119.0,
+  "activityTrainingLoad": 51.367218017578125,
+  "aerobicTrainingEffect": 2.5,
+  "anaerobicTrainingEffect": 0.800000011920929,
+  "type": "strength_training"
+ },
+ {
+  "activityId": 25459013313,
+  "startTimeLocal": "2026-12-21 05:54:41",
+  "duration": 2703.56298828125,
+  "distance": 5657.35986328125,
+  "averageHR": 128.0,
+  "averageSpeed": 2.0929999351501465,
+  "activityTrainingLoad": 41.88499450683594,
+  "aerobicTrainingEffect": 2.4000000953674316,
+  "anaerobicTrainingEffect": 0.0,
+  "avgPower": 156.0,
+  "normPower": 158.0,
+  "elevationGain": 21.0,
+  "type": "running"
+ },
+ {
   "activityId": 25440060560,
   "startTimeLocal": "2026-12-19 07:09:47",
   "duration": 6943.7119140625,
@@ -714,29 +754,5 @@
   "normPower": 166.0,
   "elevationGain": 58.0,
   "type": "running"
- },
- {
-  "activityId": 24549620414,
-  "startTimeLocal": "2026-09-29 07:12:49",
-  "duration": 3235.85302734375,
-  "distance": 0.0,
-  "averageHR": 128.0,
-  "averageSpeed": 0.0,
-  "activityTrainingLoad": 74.34561157226562,
-  "aerobicTrainingEffect": 2.9000000953674316,
-  "anaerobicTrainingEffect": 1.7000000476837158,
-  "type": "strength_training"
- },
- {
-  "activityId": 24549620117,
-  "startTimeLocal": "2026-09-28 17:46:29",
-  "duration": 1627.2490234375,
-  "distance": 0.0,
-  "averageHR": 122.0,
-  "averageSpeed": 0.0,
-  "activityTrainingLoad": 32.45429992675781,
-  "aerobicTrainingEffect": 2.200000047683716,
-  "anaerobicTrainingEffect": 0.30000001192092896,
-  "type": "strength_training"
  }
 ]

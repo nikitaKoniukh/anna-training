@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-22",
+  "syncedAt": "2026-12-23T06:46:17+02:00",
+  "sleep": {
+    "sleepSeconds": 26520,
+    "deep": 6240,
+    "light": 15360,
+    "rem": 4920,
+    "awake": 960,
+    "start": 1797890599000,
+    "end": 1797918079000,
+    "score": 90,
+    "avgOvernightHrv": 54.0,
+    "restingHeartRate": 59,
+    "bodyBatteryChange": 58,
+    "avgSleepStress": 19.0,
+    "spo2Avg": null,
+    "spo2Low": null
+  },
+  "hrv": {
+    "lastNightAvg": 54,
+    "lastNight5MinHigh": 101,
+    "weeklyAvg": 46,
+    "status": "BALANCED",
+    "feedbackPhrase": "HRV_BALANCED_2",
+    "baseline": {
+      "lowUpper": 40,
+      "balancedLow": 44,
+      "balancedUpper": 63,
+      "markerValue": 0.30262756
+    }
+  },
+  "readiness": {
+    "score": 75,
+    "level": "HIGH",
+    "feedbackShort": "WELL_RECOVERED",
+    "sleepScore": 90,
+    "recoveryTime": 0,
+    "acuteLoad": 326,
+    "hrvWeeklyAverage": 46,
+    "hrvFactorPercent": 85,
+    "sleepHistoryFactorPercent": 80,
+    "stressHistoryFactorPercent": 62,
+    "acwrFactorPercent": 87,
+    "latest": {
+      "score": 64,
+      "level": "MODERATE",
+      "recoveryTime": 953,
+      "at": "2026-12-22T08:24"
+    }
+  },
+  "stats": {
+    "totalSteps": 9323,
+    "restingHeartRate": 59,
+    "averageStressLevel": 24,
+    "maxStressLevel": 95,
+    "bodyBatteryHighestValue": 74,
+    "bodyBatteryLowestValue": 28,
+    "bodyBatteryMostRecentValue": 63,
+    "moderateIntensityMinutes": 46,
+    "vigorousIntensityMinutes": 12,
+    "activeKilocalories": 441.0,
+    "bmrKilocalories": 1442.0,
+    "totalKilocalories": 1883.0
+  },
+  "trainingStatus": {
+    "vo2max": 46.8,
+    "status": "MAINTAINING_3",
+    "acuteLoad": 391,
+    "chronicLoad": 310,
+    "acwr": 1.2,
+    "loadBalance": {
+      "monthlyLoadAerobicLow": 679.57733,
+      "monthlyLoadAerobicHigh": 513.3227,
+      "monthlyLoadAnaerobic": 20.1129,
+      "trainingBalanceFeedbackPhrase": "ON_TARGET"
+    }
+  },
+  "spo2": null,
+  "activities": [
+    {
+      "activityId": 25469468055,
+      "activityName": "Strength",
+      "startTimeLocal": "2026-12-22 07:15:52",
+      "duration": 4110.64111328125,
+      "movingDuration": 4110.64111328125,
+      "averageHR": 119.0,
+      "maxHR": 158.0,
+      "aerobicTrainingEffect": 2.5,
+      "anaerobicTrainingEffect": 0.800000011920929,
+      "trainingEffectLabel": "AEROBIC_BASE",
+      "activityTrainingLoad": 51.367218017578125,
+      "calories": 297.0,
+      "lapCount": 1,
+      "hrTimeInZone_1": 2707.644,
+      "hrTimeInZone_2": 632.994,
+      "hrTimeInZone_3": 359.001,
+      "hrTimeInZone_4": 31.999,
+      "hrTimeInZone_5": 0.0,
+      "type": "strength_training"
+    }
+  ]
+}

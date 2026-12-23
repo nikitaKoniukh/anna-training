@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-21",
+  "syncedAt": "2026-12-23T06:46:16+02:00",
+  "sleep": {
+    "sleepSeconds": 27300,
+    "deep": 5040,
+    "light": 18480,
+    "rem": 3780,
+    "awake": 720,
+    "start": 1797803507000,
+    "end": 1797831527000,
+    "score": 86,
+    "avgOvernightHrv": 46.0,
+    "restingHeartRate": 61,
+    "bodyBatteryChange": 53,
+    "avgSleepStress": 20.0,
+    "spo2Avg": null,
+    "spo2Low": null
+  },
+  "hrv": {
+    "lastNightAvg": 46,
+    "lastNight5MinHigh": 63,
+    "weeklyAvg": 45,
+    "status": "BALANCED",
+    "feedbackPhrase": "HRV_BALANCED_2",
+    "baseline": {
+      "lowUpper": 40,
+      "balancedLow": 44,
+      "balancedUpper": 63,
+      "markerValue": 0.27630615
+    }
+  },
+  "readiness": {
+    "score": 71,
+    "level": "MODERATE",
+    "feedbackShort": "RECOVERED_AND_READY",
+    "sleepScore": 86,
+    "recoveryTime": 0,
+    "acuteLoad": 344,
+    "hrvWeeklyAverage": 45,
+    "hrvFactorPercent": 80,
+    "sleepHistoryFactorPercent": 76,
+    "stressHistoryFactorPercent": 66,
+    "acwrFactorPercent": 84,
+    "latest": {
+      "score": 59,
+      "level": "MODERATE",
+      "recoveryTime": 978,
+      "at": "2026-12-21T06:40"
+    }
+  },
+  "stats": {
+    "totalSteps": 18245,
+    "restingHeartRate": 61,
+    "averageStressLevel": 34,
+    "maxStressLevel": 98,
+    "bodyBatteryHighestValue": 67,
+    "bodyBatteryLowestValue": 16,
+    "bodyBatteryMostRecentValue": 28,
+    "moderateIntensityMinutes": 18,
+    "vigorousIntensityMinutes": 28,
+    "activeKilocalories": 486.0,
+    "bmrKilocalories": 1442.0,
+    "totalKilocalories": 1928.0
+  },
+  "trainingStatus": {
+    "vo2max": 46.8,
+    "status": "PRODUCTIVE_2",
+    "acuteLoad": 397,
+    "chronicLoad": 306,
+    "acwr": 1.2,
+    "loadBalance": {
+      "monthlyLoadAerobicLow": 640.1216,
+      "monthlyLoadAerobicHigh": 513.3227,
+      "monthlyLoadAnaerobic": 20.1129,
+      "trainingBalanceFeedbackPhrase": "ON_TARGET"
+    }
+  },
+  "spo2": null,
+  "activities": [
+    {
+      "activityId": 25459013313,
+      "activityName": "Восст. 45' ≤128",
+      "startTimeLocal": "2026-12-21 05:54:41",
+      "duration": 2703.56298828125,
+      "movingDuration": 2694.1019897460938,
+      "distance": 5657.35986328125,
+      "elevationGain": 21.0,
+      "averageHR": 128.0,
+      "maxHR": 141.0,
+      "averageSpeed": 2.0929999351501465,
+      "avgPower": 156.0,
+      "normPower": 158.0,
+      "maxPower": 221.0,
+      "averageRunningCadenceInStepsPerMinute": 169.765625,
+      "aerobicTrainingEffect": 2.4000000953674316,
+      "anaerobicTrainingEffect": 0.0,
+      "trainingEffectLabel": "AEROBIC_BASE",
+      "activityTrainingLoad": 41.88499450683594,
+      "calories": 279.0,
+      "workoutId": 1798949378,
+      "lapCount": 7,
+      "hrTimeInZone_1": 13.89,
+      "hrTimeInZone_2": 1827.938,
+      "hrTimeInZone_3": 861.622,
+      "hrTimeInZone_4": 0.0,
+      "hrTimeInZone_5": 0.0,
+      "type": "running",
+      "avgPace": "7:57/km",
+      "laps": [
+        {
+          "lapIndex": 1,
+          "duration": 466.366,
+          "distance": 1000.0,
+          "averageHR": 125.0,
+          "maxHR": 140.0,
+          "averageSpeed": 2.1440000534057617,
+          "averagePower": 159.0,
+          "elevationGain": 2.0,
+          "intensityType": "ACTIVE",
+          "pace": "7:46/km"
+        },
+        {
+          "lapIndex": 2,
+          "duration": 471.41,
+          "distance": 1000.0,
+          "averageHR": 127.0,
+          "maxHR": 131.0,
+          "averageSpeed": 2.121000051498413,
+          "averagePower": 154.0,
+          "elevationGain": 1.0,
+          "intensityType": "ACTIVE",
+          "pace": "7:51/km"
+        },
+        {
+          "lapIndex": 3,
+          "duration": 487.724,
+          "distance": 1000.0,
+          "averageHR": 129.0,
+          "maxHR": 135.0,
+          "averageSpeed": 2.049999952316284,
+          "averagePower": 153.0,
+          "elevationGain": 5.0,
+          "intensityType": "ACTIVE",
+          "pace": "8:07/km"
+        },
+        {
+          "lapIndex": 4,
+          "duration": 484.122,
+          "distance": 1000.0,
+          "averageHR": 128.0,
+          "maxHR": 141.0,
+          "averageSpeed": 2.065999984741211,
+          "averagePower": 154.0,
+          "elevationGain": 3.0,
+          "intensityType": "ACTIVE",
+          "pace": "8:04/km"
+        },
+        {
+          "lapIndex": 5,
+          "duration": 476.71,
+          "distance": 1000.0,
+          "averageHR": 128.0,
+          "maxHR": 140.0,
+          "averageSpeed": 2.0980000495910645,
+          "averagePower": 156.0,
+          "elevationGain": 4.0,
+          "intensityType": "ACTIVE",
+          "pace": "7:56/km"
+        },
+        {
+          "lapIndex": 6,
+          "duration": 313.668,
+          "distance": 649.84,
+          "averageHR": 130.0,
+          "maxHR": 137.0,
+          "averageSpeed": 2.072000026702881,
+          "averagePower": 158.0,
+          "elevationGain": 4.0,
+          "intensityType": "ACTIVE",
+          "pace": "8:02/km"
+        },
+        {
+          "lapIndex": 7,
+          "duration": 3.563,
+          "distance": 7.52,
+          "averageHR": 135.0,
+          "maxHR": 136.0,
+          "averageSpeed": 2.1110000610351562,
+          "averagePower": 139.0,
+          "elevationGain": 0.0,
+          "intensityType": "ACTIVE",
+          "pace": "7:53/km"
+        }
+      ]
+    }
+  ]
+}
