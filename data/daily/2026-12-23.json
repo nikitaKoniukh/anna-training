@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "syncedAt": "2026-12-23T06:46:17+02:00",
+  "syncedAt": "2026-12-26T09:07:23+02:00",
   "sleep": {
     "sleepSeconds": 23760,
     "deep": 3540,
@@ -43,41 +43,62 @@
     "stressHistoryFactorPercent": 58,
     "acwrFactorPercent": 88,
     "latest": {
-      "score": 47,
+      "score": 34,
       "level": "LOW",
-      "recoveryTime": 1418,
-      "at": "2026-12-23T06:36"
+      "recoveryTime": 2084,
+      "at": "2026-12-23T13:02"
     }
   },
   "stats": {
-    "totalSteps": 10549,
+    "totalSteps": 21652,
     "restingHeartRate": 64,
-    "averageStressLevel": 22,
-    "maxStressLevel": 97,
+    "averageStressLevel": 38,
+    "maxStressLevel": 99,
     "bodyBatteryHighestValue": 86,
-    "bodyBatteryLowestValue": 63,
-    "bodyBatteryMostRecentValue": 69,
-    "moderateIntensityMinutes": 17,
-    "vigorousIntensityMinutes": 45,
-    "activeKilocalories": 369.0,
-    "bmrKilocalories": 398.0,
-    "totalKilocalories": 767.0
+    "bodyBatteryLowestValue": 12,
+    "bodyBatteryMostRecentValue": 24,
+    "moderateIntensityMinutes": 38,
+    "vigorousIntensityMinutes": 60,
+    "activeKilocalories": 833.0,
+    "bmrKilocalories": 1442.0,
+    "totalKilocalories": 2275.0
   },
   "trainingStatus": {
     "vo2max": 46.8,
-    "status": "PRODUCTIVE_2",
-    "acuteLoad": 429,
-    "chronicLoad": 321,
-    "acwr": 1.3,
+    "status": "PRODUCTIVE_6",
+    "acuteLoad": 533,
+    "chronicLoad": 340,
+    "acwr": 1.5,
     "loadBalance": {
-      "monthlyLoadAerobicLow": 762.0595,
+      "monthlyLoadAerobicLow": 806.4965,
       "monthlyLoadAerobicHigh": 364.10574,
-      "monthlyLoadAnaerobic": 20.1129,
+      "monthlyLoadAnaerobic": 57.046326,
       "trainingBalanceFeedbackPhrase": "ON_TARGET"
     }
   },
   "spo2": null,
   "activities": [
+    {
+      "activityId": 25481999870,
+      "activityName": "Strength",
+      "startTimeLocal": "2026-12-23 12:31:33",
+      "duration": 1860.947998046875,
+      "movingDuration": 1860.947998046875,
+      "averageHR": 126.0,
+      "maxHR": 172.0,
+      "aerobicTrainingEffect": 2.5,
+      "anaerobicTrainingEffect": 2.299999952316284,
+      "trainingEffectLabel": "ANAEROBIC_CAPACITY",
+      "activityTrainingLoad": 81.37034606933594,
+      "calories": 177.0,
+      "lapCount": 1,
+      "hrTimeInZone_1": 1045.452,
+      "hrTimeInZone_2": 200.004,
+      "hrTimeInZone_3": 210.002,
+      "hrTimeInZone_4": 125.999,
+      "hrTimeInZone_5": 137.998,
+      "type": "strength_training"
+    },
     {
       "activityId": 25479666621,
       "activityName": "МТ 2×15' 136–143 · 60'",

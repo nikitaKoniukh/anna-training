@@ -1,5 +1,40 @@
 [
  {
+  "activityId": 25506878116,
+  "startTimeLocal": "2026-12-26 06:45:12",
+  "duration": 7244.0498046875,
+  "distance": 16846.900390625,
+  "averageHR": 132.0,
+  "averageSpeed": 2.3259999752044678,
+  "activityTrainingLoad": 150.98829650878906,
+  "aerobicTrainingEffect": 4.0,
+  "anaerobicTrainingEffect": 0.0,
+  "avgPower": 174.0,
+  "normPower": 177.0,
+  "elevationGain": 148.0,
+  "type": "running"
+ },
+ {
+  "activityId": 25489816605,
+  "startTimeLocal": "2026-12-24 07:12:49",
+  "duration": 3344.77197265625,
+  "averageHR": 122.0,
+  "activityTrainingLoad": 64.05952453613281,
+  "aerobicTrainingEffect": 2.5,
+  "anaerobicTrainingEffect": 1.7000000476837158,
+  "type": "strength_training"
+ },
+ {
+  "activityId": 25481999870,
+  "startTimeLocal": "2026-12-23 12:31:33",
+  "duration": 1860.947998046875,
+  "averageHR": 126.0,
+  "activityTrainingLoad": 81.37034606933594,
+  "aerobicTrainingEffect": 2.5,
+  "anaerobicTrainingEffect": 2.299999952316284,
+  "type": "strength_training"
+ },
+ {
   "activityId": 25479666621,
   "startTimeLocal": "2026-12-23 05:35:54",
   "duration": 3609.281982421875,
@@ -726,33 +761,6 @@
   "avgPower": 165.0,
   "normPower": 170.0,
   "elevationGain": 43.0,
-  "type": "running"
- },
- {
-  "activityId": 24562409375,
-  "startTimeLocal": "2026-10-01 07:13:19",
-  "duration": 3898.0458984375,
-  "distance": 0.0,
-  "averageHR": 108.0,
-  "averageSpeed": 0.0,
-  "activityTrainingLoad": 26.180221557617188,
-  "aerobicTrainingEffect": 1.899999976158142,
-  "anaerobicTrainingEffect": 0.6000000238418579,
-  "type": "strength_training"
- },
- {
-  "activityId": 24549687264,
-  "startTimeLocal": "2026-09-30 06:05:08",
-  "duration": 2420.9609375,
-  "distance": 5017.06982421875,
-  "averageHR": 134.0,
-  "averageSpeed": 2.072000026702881,
-  "activityTrainingLoad": 48.474395751953125,
-  "aerobicTrainingEffect": 2.700000047683716,
-  "anaerobicTrainingEffect": 0.0,
-  "avgPower": 163.0,
-  "normPower": 166.0,
-  "elevationGain": 58.0,
   "type": "running"
  }
 ]
