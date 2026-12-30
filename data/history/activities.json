@@ -1,5 +1,77 @@
 [
  {
+  "activityId": 25554027994,
+  "startTimeLocal": "2026-12-30 12:35:22",
+  "duration": 2927.613037109375,
+  "distance": 0.0,
+  "averageHR": 139.0,
+  "averageSpeed": 0.0,
+  "activityTrainingLoad": 192.56607055664062,
+  "aerobicTrainingEffect": 3.299999952316284,
+  "anaerobicTrainingEffect": 3.200000047683716,
+  "type": "hiit"
+ },
+ {
+  "activityId": 25539921136,
+  "startTimeLocal": "2026-12-29 07:13:30",
+  "duration": 4038.7880859375,
+  "averageHR": 116.0,
+  "activityTrainingLoad": 57.119598388671875,
+  "aerobicTrainingEffect": 2.299999952316284,
+  "anaerobicTrainingEffect": 1.399999976158142,
+  "type": "strength_training"
+ },
+ {
+  "activityId": 25533699214,
+  "startTimeLocal": "2026-12-28 16:16:18",
+  "duration": 3422.236083984375,
+  "distance": 7996.47021484375,
+  "averageHR": 136.0,
+  "averageSpeed": 2.3369998931884766,
+  "activityTrainingLoad": 105.62875366210938,
+  "aerobicTrainingEffect": 3.4000000953674316,
+  "anaerobicTrainingEffect": 0.0,
+  "avgPower": 176.0,
+  "normPower": 182.0,
+  "elevationGain": 52.0,
+  "type": "running"
+ },
+ {
+  "activityId": 25532553395,
+  "startTimeLocal": "2026-12-28 07:46:20",
+  "duration": 2897.240966796875,
+  "averageHR": 115.0,
+  "activityTrainingLoad": 47.475128173828125,
+  "aerobicTrainingEffect": 2.299999952316284,
+  "anaerobicTrainingEffect": 0.8999999761581421,
+  "type": "strength_training"
+ },
+ {
+  "activityId": 25524082914,
+  "startTimeLocal": "2026-12-27 17:31:47",
+  "duration": 1812.7989501953125,
+  "distance": 3669.320068359375,
+  "averageHR": 126.0,
+  "averageSpeed": 2.0239999294281006,
+  "activityTrainingLoad": 29.295944213867188,
+  "aerobicTrainingEffect": 2.0999999046325684,
+  "anaerobicTrainingEffect": 0.0,
+  "avgPower": 153.0,
+  "normPower": 157.0,
+  "elevationGain": 26.0,
+  "type": "running"
+ },
+ {
+  "activityId": 25518770083,
+  "startTimeLocal": "2026-12-27 11:15:41",
+  "duration": 1939.823974609375,
+  "averageHR": 144.0,
+  "activityTrainingLoad": 119.78395080566406,
+  "aerobicTrainingEffect": 3.299999952316284,
+  "anaerobicTrainingEffect": 2.0,
+  "type": "strength_training"
+ },
+ {
   "activityId": 25506878116,
   "startTimeLocal": "2026-12-26 06:45:12",
   "duration": 7244.0498046875,
@@ -719,48 +791,6 @@
   "avgPower": 171.0,
   "normPower": 175.0,
   "elevationGain": 60.0,
-  "type": "running"
- },
- {
-  "activityId": 24622090362,
-  "startTimeLocal": "2026-10-06 07:33:11",
-  "duration": 2829.884033203125,
-  "distance": 0.0,
-  "averageHR": 126.0,
-  "averageSpeed": 0.0,
-  "activityTrainingLoad": 68.06051635742188,
-  "aerobicTrainingEffect": 2.5999999046325684,
-  "anaerobicTrainingEffect": 2.0,
-  "type": "strength_training"
- },
- {
-  "activityId": 24614120856,
-  "startTimeLocal": "2026-10-05 05:49:24",
-  "duration": 2441.385986328125,
-  "distance": 5007.259765625,
-  "averageHR": 134.0,
-  "averageSpeed": 2.0510001182556152,
-  "activityTrainingLoad": 45.73292541503906,
-  "aerobicTrainingEffect": 2.5999999046325684,
-  "anaerobicTrainingEffect": 0.0,
-  "avgPower": 161.0,
-  "normPower": 164.0,
-  "elevationGain": 40.0,
-  "type": "running"
- },
- {
-  "activityId": 24614117639,
-  "startTimeLocal": "2026-10-03 06:11:17",
-  "duration": 1937.27001953125,
-  "distance": 4015.030029296875,
-  "averageHR": 128.0,
-  "averageSpeed": 2.072999954223633,
-  "activityTrainingLoad": 40.397613525390625,
-  "aerobicTrainingEffect": 2.5,
-  "anaerobicTrainingEffect": 0.0,
-  "avgPower": 165.0,
-  "normPower": 170.0,
-  "elevationGain": 43.0,
   "type": "running"
  }
 ]

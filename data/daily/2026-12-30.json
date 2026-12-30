@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-30",
+  "syncedAt": "2026-12-30T15:24:52+02:00",
+  "sleep": {
+    "sleepSeconds": 24120,
+    "deep": 3600,
+    "light": 15180,
+    "rem": 5340,
+    "awake": 300,
+    "start": 1798586399000,
+    "end": 1798610819000,
+    "score": 83,
+    "avgOvernightHrv": 45.0,
+    "restingHeartRate": 61,
+    "bodyBatteryChange": 52,
+    "avgSleepStress": 20.0,
+    "spo2Avg": null,
+    "spo2Low": null
+  },
+  "hrv": {
+    "lastNightAvg": 45,
+    "lastNight5MinHigh": 72,
+    "weeklyAvg": 46,
+    "status": "BALANCED",
+    "feedbackPhrase": "HRV_BALANCED_2",
+    "baseline": {
+      "lowUpper": 40,
+      "balancedLow": 44,
+      "balancedUpper": 62,
+      "markerValue": 0.305542
+    }
+  },
+  "readiness": {
+    "score": 60,
+    "level": "MODERATE",
+    "feedbackShort": "RECOVERED_AND_READY",
+    "sleepScore": 83,
+    "recoveryTime": 0,
+    "acuteLoad": 583,
+    "hrvWeeklyAverage": 46,
+    "hrvFactorPercent": 86,
+    "sleepHistoryFactorPercent": 74,
+    "stressHistoryFactorPercent": 70,
+    "acwrFactorPercent": 76,
+    "latest": {
+      "score": 6,
+      "level": "POOR",
+      "recoveryTime": 3123,
+      "at": "2026-12-30T13:24"
+    }
+  },
+  "stats": {
+    "totalSteps": 4064,
+    "restingHeartRate": 61,
+    "averageStressLevel": 30,
+    "maxStressLevel": 97,
+    "bodyBatteryHighestValue": 70,
+    "bodyBatteryLowestValue": 22,
+    "bodyBatteryMostRecentValue": 41,
+    "moderateIntensityMinutes": 0,
+    "vigorousIntensityMinutes": 0,
+    "activeKilocalories": 176.0,
+    "bmrKilocalories": 735.0,
+    "totalKilocalories": 911.0
+  },
+  "trainingStatus": {
+    "vo2max": 47.0,
+    "status": "PRODUCTIVE_6",
+    "acuteLoad": 828,
+    "chronicLoad": 479,
+    "acwr": 1.7,
+    "loadBalance": {
+      "monthlyLoadAerobicLow": 1269.1821,
+      "monthlyLoadAerobicHigh": 318.72327,
+      "monthlyLoadAnaerobic": 208.60051,
+      "trainingBalanceFeedbackPhrase": "AEROBIC_HIGH_SHORTAGE"
+    }
+  },
+  "spo2": null,
+  "activities": [
+    {
+      "activityId": 25554027994,
+      "activityName": "HIIT",
+      "startTimeLocal": "2026-12-30 12:35:22",
+      "duration": 2927.613037109375,
+      "movingDuration": 2927.613037109375,
+      "distance": 0.0,
+      "averageHR": 139.0,
+      "maxHR": 179.0,
+      "averageSpeed": 0.0,
+      "aerobicTrainingEffect": 3.299999952316284,
+      "anaerobicTrainingEffect": 3.200000047683716,
+      "trainingEffectLabel": "SPEED",
+      "activityTrainingLoad": 192.56607055664062,
+      "calories": 308.0,
+      "lapCount": 1,
+      "hrTimeInZone_1": 661.998,
+      "hrTimeInZone_2": 333.991,
+      "hrTimeInZone_3": 658.007,
+      "hrTimeInZone_4": 317.004,
+      "hrTimeInZone_5": 709.997,
+      "type": "hiit"
+    }
+  ]
+}
